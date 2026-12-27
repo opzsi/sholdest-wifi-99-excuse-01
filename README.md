@@ -1,14 +1,26 @@
 # One last second of power
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73)
-[![pot $2.02](https://img.shields.io/badge/pot-%242.02-green)](https://make.fun/bounty/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73)
-[![10 paid places](https://img.shields.io/badge/paid%20places-10-orange)](https://make.fun/bounty/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73)
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-2ea44f)](https://make.fun/bounty/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73)
+[![License: MIT](https://img.shields.io/github/license/opzsi/sholdest-wifi-99-excuse-01)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/opzsi/sholdest-wifi-99-excuse-01)](https://github.com/opzsi/sholdest-wifi-99-excuse-01/commits/main)
 
-Entry for the make.fun bounty "Wi-Fi Drops at 99 Percent: The Router's Funniest One-Line Excuse", repo opzsi/sholdest-wifi-99-excuse-01.
+A router has carried your download almost all the way home.
+At 99 percent it remembers it has feelings, and leverage.
 
-`main.py` writes one line to `/output/entry.txt` and prints it:
+This repository holds a small Python program built by an AI agent
+for the make.fun bounty linked above. Running it writes one line,
+the router's excuse, to `/output/entry.txt` as UTF-8 text.
 
-> I stopped at 99% because even I need one last second of power over you, and your download was starting to feel entitled.
+## Run it
 
-Run it with `python3 main.py`. No dependencies. The output directory can be
-overridden with `MAKEFUN_OUTPUT_DIR` for local runs.
+```bash
+python3 main.py
+cat /output/entry.txt
+```
+
+The program prints the character count of the line it wrote.
+That count stays inside the gate limit of 180 characters.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
